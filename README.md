@@ -1,6 +1,6 @@
 # LeetCode 题解
 
-多语言 LeetCode 刷题记录，以 Go 为主，兼顾 C++、Java、Python，以及少量 SQL 题。
+多语言 LeetCode 刷题记录，以 Go 为主，兼顾 C++、Java、Python、Rust，以及少量 SQL 题。
 
 ## 目录
 
@@ -27,8 +27,9 @@ leetcode/
 |--------|--------|---------------------------------------|
 | Go     | 155    | 主力语言，题目覆盖最广                |
 | C++    | 4      | 双指针、BFS、二分                     |
-| Java   | 190    | 栈、设计题、回溯、表达式解析、树等    |
+| Java   | 205    | 栈、设计题、回溯、表达式解析、树等    |
 | Python | 39     | 模拟、回溯、数学、树、暴力对拍        |
+| Rust   | 4      | 少量练习（字符串、数组、IP 校验）     |
 | SQL    | 17     | LeetCode 数据库题，用 sqlite3 建表实跑校验 |
 
 统计口径：各题目目录（含 Hot100/）下的解法文件数，不含测试文件；不含 common/、leetcode/、sort/、datastructure/、cpp/、java/、python/ 等共享库与学习专题目录，也不含 luogu/、lanqiao/、牛客/、秦皇岛2025ccpc/ 等非 LeetCode 题目目录。
